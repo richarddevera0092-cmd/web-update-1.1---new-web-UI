@@ -1,0 +1,24 @@
+const {chromium}=require('playwright');
+const path=require('path');
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ const page=await browser.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1});
+ let errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())});
+ await page.goto('http://127.0.0.1:4173/');await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'verification/desktop-1920.png'});
+ console.log(await page.locator('h1').boundingBox(),await page.locator('.dr-description').boundingBox(),await page.locator('.dr-open').boundingBox());
+ if(await page.locator('#dr-division').inputValue()!=='Pangasinan II')throw Error('division');
+ if(!(await page.locator('#dr-division').getAttribute('readonly')!==null))throw Error('division not readonly');
+ if(await page.locator('#dr-year').inputValue()!=='2026–2027')throw Error('year');
+ await page.selectOption('#dr-school','demo-2');await page.selectOption('#dr-year','2027–2028');
+ await page.getByRole('button',{name:'Open division dashboard'}).click();
+ console.log('Dashboard callback:',await page.getByRole('status').innerText());
+ await page.getByRole('button',{name:'Sign in'}).click();console.log('Sign-in callback:',await page.getByRole('status').innerText());
+ await page.getByRole('button',{name:'Teacher view'}).click();console.log('Navigation callback:',await page.getByRole('status').innerText());
+ await page.setViewportSize({width:390,height:844});await page.reload();await page.evaluate(()=>document.fonts.ready);
+ await page.screenshot({path:'verification/mobile-390.png',fullPage:true});
+ console.log('Mobile dimensions',await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth,height:document.documentElement.scrollHeight})));
+ await page.setViewportSize({width:1366,height:768});await page.reload();await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'verification/desktop-1366.png'});
+ await page.setViewportSize({width:1920,height:1080});await page.goto('http://127.0.0.1:4173/?artwork=vector');await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'verification/vector-alternative.png'});
+ console.log('Errors:',errors);if(errors.length)process.exitCode=1;
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

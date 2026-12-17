@@ -1,0 +1,9 @@
+{ x: 72, y: 261.28125, width: 818.875, height: 162.625 } { x: 72, y: 473.4375, width: 818.875, height: 70.3125 } { x: 72, y: 727.640625, width: 818.875, height: 75.0625 }
+Dashboard callback: Demo selection: {"division":"Pangasinan II","schoolId":"demo-2","schoolYear":"2027–2028"}
+×
+Sign-in callback: Demo sign-in event. Connect your existing authentication handler.
+×
+Navigation callback: Demo navigation: teacher
+×
+Mobile dimensions { width: 390, viewport: 390, height: 980 }
+Errors: []

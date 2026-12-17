@@ -1,0 +1,4 @@
+- approved-reference.png: Division Analytics Dashboard Hero.png (1671×941), user-approved AI-generated design supplied in the conversation.
+- original-ray-direction.webp: image(10).webp (1600×900), earlier user-supplied direction for uneven ray lengths and colors.
+- public/assets/division-logo.webp: the original user-supplied 960×960 official transparent logo.webp; copied unchanged.
+- The screenshot reference is included for visual comparison and is not served as a background.

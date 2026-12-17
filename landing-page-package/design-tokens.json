@@ -1,0 +1,8 @@
+{
+  "reference": {"sourcePixelWidth": 1671, "sourcePixelHeight": 941, "targetDesktopWidth": 1920, "targetDesktopHeight": 1080, "layoutCoordinateWidth": 1280, "layoutCoordinateHeight": 720},
+  "color": {"navy": "#061e4a", "navyDeep": "#031943", "fieldOverlay": "#06204d80", "fieldOutline": "#1b70bf", "navOutline": "#347cbe", "text": "#fafaff", "accent": "#ffd200", "accentLight": "#ffe96a", "accentDark": "#ffc900", "focus": "#83dcff", "sealBorder": "#ffe141"},
+  "typography": {"heading": {"family": "Montserrat", "weight": 700, "sizeAt1280": 50.43, "lineHeight": 1.075, "letterSpacingEm": -0.012}, "body": {"family": "Inter", "sizeAt1280": 16.51, "weight": 400, "lineHeight": 1.42}, "label": {"family": "Inter", "weight": 700, "sizeAt1280": 13.82}},
+  "desktopGeometry1280": {"content": {"x": 48, "y": 132, "width": 546}, "nav": {"x": 375, "y": 17, "width": 675, "height": 40}, "seal": {"centerX": 910, "centerY": 308, "diameter": 350}, "fields": {"x": 48, "y": 418, "gap": 16, "height": 38.5}, "dashboardButton": {"x": 48, "y": 486, "width": 546, "height": 50}},
+  "mobile": {"breakpointPx": 900, "sidePaddingPercent": 5, "minControlHeightPx": 44, "artwork": "vector"},
+  "sourceArtwork": {"desktopDefault": "hero-artwork.webp + ribbons.webp + division-logo.webp", "editableAlternate": "sunburst.svg + six medallions"}
+}
