@@ -1,0 +1,10 @@
+{
+  "version":"1.0",
+  "reference":{"width":1237,"height":1272,"desktopCoordinates":"multiply by viewport width / 1237"},
+  "colors":{"backdrop":"#0b1532","backdropDeep":"#08122e","panelTop":"rgba(36,49,77,.77)","panelBottom":"rgba(24,35,63,.79)","panelBorder":"#41516caa","primaryText":"#f3f6ff","secondaryText":"#a9b8d3","accent":"#ffc94a","buttonStart":"#ffd149","buttonEnd":"#ffae44","selectBackground":"#131f38","selectBorder":"#334563","focus":"#94d5ff","grid":"#6371903d"},
+  "series":{"blue":"#3177ef","teal":"#16b6a8","purple":"#9765e6","gold":"#ffbf29","orange":"#f28638","red":"#e63951"},
+  "typographyAtReferenceWidth":{"family":"Inter","headingFamily":"Montserrat","viewHeading":24,"sectionHeading":13,"metricValue":26,"metricLabel":9.7,"subheading":9.6,"body":10.5,"tableValue":10,"tableHeading":9.8,"chartLabel":9,"chartValue":10,"navigation":9.5},
+  "layoutAtReferenceWidth":{"outerMargin":37,"headerHeight":34,"sidebarWidth":207,"sidebarGap":19,"cardGap":14,"panelRadius":13,"cardPadding":16,"twoChartColumnRatio":[1.42,1],"metricColumns":4,"metricHeight":92,"inputHeight":30,"buttonHeight":32},
+  "responsive":{"tabletBreakpoint":950,"mobileBreakpoint":650,"metricColumnsBelowTablet":2,"chartColumnsBelowTablet":1,"sidebarStacksBelow":650,"minMobileControlHeight":44},
+  "rules":{"useSharedTokensAllViews":true,"demoDataProductionAllowed":false,"addMissingFeatures":false,"preserveExistingChartUnitsAndSeries":true}
+}

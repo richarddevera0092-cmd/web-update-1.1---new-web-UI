@@ -1,0 +1,10 @@
+view heading { x: 262.953125, y: 75.953125, width: 937.0625, height: 125.609375 } metrics { x: 262.953125, y: 215.546875, width: 937.0625, height: 197.953125 } charts { x: 262.953125, y: 427.484375, width: 937.0625, height: 568.953125 } table { x: 262.953125, y: 1010.421875, width: 937.0625, height: 207.984375 }
+Download callback: Download report — design preview only. Connect to existing app behavior during integration.
+×
+Navigation callback: Teacher view — design preview only. Connect to existing app behavior during integration.
+×
+1920 { width: 1920, viewport: 1920, height: 1972 }
+1366 { width: 1366, viewport: 1366, height: 1405 }
+768 { width: 768, viewport: 768, height: 2255 }
+390 { width: 390, viewport: 390, height: 2709 }
+Errors: []
